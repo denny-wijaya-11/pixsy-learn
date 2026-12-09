@@ -1,0 +1,17 @@
+{
+  "name": "Pixsy Learn - Virtual Campus Coworking",
+  "short_name": "PixsyLearn",
+  "description": "Ekosistem kampus virtual 2D interaktif untuk kolaborasi dan akuntabilitas belajar mahasiswa.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    }
+  ]
+}
+
